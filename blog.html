@@ -1,0 +1,49 @@
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blog - Rasheeth</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <nav class="nav" aria-label="Primary">
+      <a class="logo" href="index.html" aria-label="Go to home">Rasheeth!!</a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+        <span class="nav__bar" aria-hidden="true"></span>
+        <span class="nav__bar" aria-hidden="true"></span>
+        <span class="nav__bar" aria-hidden="true"></span>
+      </button>
+      <ul id="nav-menu" class="nav__menu">
+        <li><a class="nav__link" href="index.html">Home</a></li>
+        <li><a class="nav__link nav__link--active" href="blog.html">Blog</a></li>
+        <li><a class="nav__link" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="section">
+    <h1>Blog</h1>
+    <p>
+      I write on Medium about simple code, clear systems, and practical IT management.
+    </p>
+
+    <ul class="post-list">
+      <li class="post">
+        <a class="post__link" href="https://medium.com/@fareedrasheeth/learning-about-html-css-javascript-c2e24bc7c7dc" target="_blank" rel="noopener noreferrer">
+          <span class="post__title">Learning about HTML, CSS & JavaScript</span>
+          <span class="post__meta">Published on Medium</span>
+        </a>
+      </li>
+    </ul>
+  </main>
+
+   <footer class="site-footer" role="contentinfo">
+    <!--This phone number and Email id are not original.-->
+    <p>© <span id="year"></span> Rasheeth! All rights Reserved.| Phone:<a href="tel:+94783971242">0111234567</a>| Email:<a href="mailto:port@folio.com">port@folio.com</a></p>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
